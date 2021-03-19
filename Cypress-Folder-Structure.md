@@ -1,18 +1,27 @@
 Test
 
     cypress
-    ├── fixtures                   # Compiled files (alternatively `dist`)
-    ├── generators                    # Documentation files (alternatively `doc`)
-    └── integration
-        └── pages                      # Source files (alternatively `lib` or `app`)
-    ├── mocks                    # Automated tests (alternatively `spec` or `tests`)
-    ├── plugins                   # Tools and utilities
-    ├── seeds
+    ├── fixtures                  # static or generated data used in tests
+        ├── api-mocks             # api mock objects 
+        ├── db-seeds              # db files used by generator (cy.task)
+        ├── ui-assets             # videos, images used in tests 
+
+    ├── integration               # spec files - broken down by page/feature
+        └── pages
+
+    ├── plugins
+
     ├── support
+        ├── api                
         ├── pages
-        ├──
+
     ├── util
-    ├── downloads
-    ├── screenshots
-    ├── videos
-    └── reports
+        ├── api
+        ├── pages
+        ├── generators
+          ├── collections
+
+    ├── downloads*
+    ├── screenshots*
+    ├── videos*
+    └── reports*
